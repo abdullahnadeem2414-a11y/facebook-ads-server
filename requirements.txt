@@ -1,0 +1,51 @@
+# Core dependencies
+requests
+tqdm
+pillow
+numpy
+
+# Web scraping
+playwright
+
+# Transcription
+# faster-whisper             # Works with Python 3.13+ - Replaced with OpenAI Whisper API
+
+# Web UI / API
+Flask
+
+# Video/audio utils
+imageio[ffmpeg]
+
+# NLP for better keyword extraction
+nltk
+
+# OpenAI API
+openai
+
+# Environment variables
+python-dotenv
+
+# Music analysis
+librosa
+soundfile
+
+# Video quality analysis
+opencv-python
+
+# Transcript rewriting
+spacy>=3.7.0
+textblob>=0.17.1
+
+# Video downloading and search
+yt-dlp
+duckduckgo-search
+
+# AI/ML for embeddings (optional but recommended)
+# Uncomment if you want embedding-based similarity search:
+# torch
+# torchvision
+# torchaudio
+# git+https://github.com/openai/CLIP.git
+
+# Note: To install torch with CUDA support (for GPU acceleration):
+# pip install torch torchvision torchaudio --index-url https://download.pytorch.org/whl/cu118

@@ -1,0 +1,216 @@
+{
+  "total_tokens": 3560,
+  "total_cost": 0.0010506,
+  "operations": 15,
+  "model_breakdown": {
+    "gpt-3.5-turbo": {
+      "tokens": 1476,
+      "cost": 0.0007379999999999999,
+      "calls": 3
+    },
+    "gpt-4o-mini": {
+      "tokens": 2084,
+      "cost": 0.00031259999999999995,
+      "calls": 12
+    }
+  },
+  "operation_breakdown": {
+    "detect_language": {
+      "tokens": 156,
+      "cost": 7.8e-05,
+      "calls": 2
+    },
+    "analyze_transcript": {
+      "tokens": 1320,
+      "cost": 0.00066,
+      "calls": 1
+    },
+    "rewrite_hook": {
+      "tokens": 340,
+      "cost": 5.099999999999999e-05,
+      "calls": 2
+    },
+    "rewrite_problem": {
+      "tokens": 267,
+      "cost": 4.005e-05,
+      "calls": 2
+    },
+    "rewrite_authority": {
+      "tokens": 319,
+      "cost": 4.785e-05,
+      "calls": 2
+    },
+    "rewrite_solution": {
+      "tokens": 276,
+      "cost": 4.14e-05,
+      "calls": 2
+    },
+    "generate_variants": {
+      "tokens": 614,
+      "cost": 9.209999999999999e-05,
+      "calls": 2
+    },
+    "rewrite_objection": {
+      "tokens": 133,
+      "cost": 1.995e-05,
+      "calls": 1
+    },
+    "rewrite_post_cta": {
+      "tokens": 135,
+      "cost": 2.025e-05,
+      "calls": 1
+    }
+  },
+  "detailed_log": [
+    {
+      "timestamp": "2025-10-03T21:36:36.921271",
+      "model": "gpt-3.5-turbo",
+      "operation": "detect_language",
+      "input_tokens": 77,
+      "output_tokens": 1,
+      "total_tokens": 78,
+      "cost_usd": 3.9e-05,
+      "details": "Text sample: \n    This Ramadan has been so meaningful for me. I've been reflecting on my faith and \n    spending ..."
+    },
+    {
+      "timestamp": "2025-10-03T21:36:37.674615",
+      "model": "gpt-3.5-turbo",
+      "operation": "detect_language",
+      "input_tokens": 77,
+      "output_tokens": 1,
+      "total_tokens": 78,
+      "cost_usd": 3.9e-05,
+      "details": "Text sample: \n    This Ramadan has been so meaningful for me. I've been reflecting on my faith and \n    spending ..."
+    },
+    {
+      "timestamp": "2025-10-03T21:36:41.579332",
+      "model": "gpt-3.5-turbo",
+      "operation": "analyze_transcript",
+      "input_tokens": 820,
+      "output_tokens": 500,
+      "total_tokens": 1320,
+      "cost_usd": 0.00066,
+      "details": "Language: en, Transcript length: 304 chars"
+    },
+    {
+      "timestamp": "2025-10-03T21:36:43.363628",
+      "model": "gpt-4o-mini",
+      "operation": "rewrite_hook",
+      "input_tokens": 144,
+      "output_tokens": 24,
+      "total_tokens": 168,
+      "cost_usd": 2.52e-05,
+      "details": "Layer: hook, Original: This Ramadan has been so meaningful for me. I've been reflecting on my faith and \n    spending more ..."
+    },
+    {
+      "timestamp": "2025-10-03T21:36:44.369411",
+      "model": "gpt-4o-mini",
+      "operation": "rewrite_problem",
+      "input_tokens": 127,
+      "output_tokens": 8,
+      "total_tokens": 135,
+      "cost_usd": 2.025e-05,
+      "details": "Layer: problem, Original: What has this month taught you?..."
+    },
+    {
+      "timestamp": "2025-10-03T21:36:45.636041",
+      "model": "gpt-4o-mini",
+      "operation": "rewrite_authority",
+      "input_tokens": 144,
+      "output_tokens": 23,
+      "total_tokens": 167,
+      "cost_usd": 2.505e-05,
+      "details": "Layer: authority, Original: I wanted to share this experience with you because I know many of you are also on \n    your own spir..."
+    },
+    {
+      "timestamp": "2025-10-03T21:36:46.580528",
+      "model": "gpt-4o-mini",
+      "operation": "rewrite_solution",
+      "input_tokens": 132,
+      "output_tokens": 11,
+      "total_tokens": 143,
+      "cost_usd": 2.1449999999999996e-05,
+      "details": "Layer: solution, Original: The peace I feel during these moments is indescribable...."
+    },
+    {
+      "timestamp": "2025-10-03T21:36:51.232231",
+      "model": "gpt-4o-mini",
+      "operation": "generate_variants",
+      "input_tokens": 144,
+      "output_tokens": 151,
+      "total_tokens": 295,
+      "cost_usd": 4.424999999999999e-05,
+      "details": "Base transcript: This Ramadan has been incredibly meaningful for me. I've been reflecting deeply on my faith and dedi..., Variants: 2"
+    },
+    {
+      "timestamp": "2025-10-03T21:36:52.810991",
+      "model": "gpt-4o-mini",
+      "operation": "rewrite_hook",
+      "input_tokens": 146,
+      "output_tokens": 26,
+      "total_tokens": 172,
+      "cost_usd": 2.5799999999999997e-05,
+      "details": "Layer: hook, Original: Tired of wasting money on ads that don't work? Our new platform analyzes your \n    video content and..."
+    },
+    {
+      "timestamp": "2025-10-03T21:36:53.941185",
+      "model": "gpt-4o-mini",
+      "operation": "rewrite_problem",
+      "input_tokens": 120,
+      "output_tokens": 12,
+      "total_tokens": 132,
+      "cost_usd": 1.98e-05,
+      "details": "Layer: problem, Original: ..."
+    },
+    {
+      "timestamp": "2025-10-03T21:36:55.309519",
+      "model": "gpt-4o-mini",
+      "operation": "rewrite_authority",
+      "input_tokens": 136,
+      "output_tokens": 16,
+      "total_tokens": 152,
+      "cost_usd": 2.28e-05,
+      "details": "Layer: authority, Original: We've helped over 1000 businesses \n    increase their ROI by 300%...."
+    },
+    {
+      "timestamp": "2025-10-03T21:36:56.148171",
+      "model": "gpt-4o-mini",
+      "operation": "rewrite_solution",
+      "input_tokens": 120,
+      "output_tokens": 13,
+      "total_tokens": 133,
+      "cost_usd": 1.995e-05,
+      "details": "Layer: solution, Original: ..."
+    },
+    {
+      "timestamp": "2025-10-03T21:36:58.396175",
+      "model": "gpt-4o-mini",
+      "operation": "rewrite_objection",
+      "input_tokens": 120,
+      "output_tokens": 13,
+      "total_tokens": 133,
+      "cost_usd": 1.995e-05,
+      "details": "Layer: objection, Original: ..."
+    },
+    {
+      "timestamp": "2025-10-03T21:36:59.495363",
+      "model": "gpt-4o-mini",
+      "operation": "rewrite_post_cta",
+      "input_tokens": 122,
+      "output_tokens": 13,
+      "total_tokens": 135,
+      "cost_usd": 2.025e-05,
+      "details": "Layer: post_cta, Original: ..."
+    },
+    {
+      "timestamp": "2025-10-03T21:37:04.765920",
+      "model": "gpt-4o-mini",
+      "operation": "generate_variants",
+      "input_tokens": 131,
+      "output_tokens": 188,
+      "total_tokens": 319,
+      "cost_usd": 4.785e-05,
+      "details": "Base transcript: Frustrated with spending money on ads that fall flat. Our new platform examines your video content a..., Variants: 2"
+    }
+  ]
+}
